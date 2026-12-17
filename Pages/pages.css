@@ -1,0 +1,4 @@
+.sidebar {
+    position: fixed;
+    overflow-y:scroll 5px gray
+}
